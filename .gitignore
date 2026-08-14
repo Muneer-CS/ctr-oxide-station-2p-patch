@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Generated and temporary files
+*.log
+tmp/
+temp/
+work/
+output/
+outputs/
+dist/
+build/
+
+# Game images, patches, and emulator artifacts
+*.bin
+*.cue
+*.iso
+*.img
+*.chd
+*.pbp
+*.ecm
+*.ppf
+*.xdelta
+*.xdelta3
+*.sbi
+*.mcr
+*.mcd
+*.sav
+*.state
+*.state.*
+
+# Archives may accidentally contain game data
+*.7z
+*.rar
+*.zip
+
